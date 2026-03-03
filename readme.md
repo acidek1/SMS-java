@@ -61,6 +61,7 @@ Aplikacja do zarządzania danymi studentów z graficznym interfejsem użytkownik
 
 #### Krok 3: Uruchom aplikację
 1. Otwórz plik **Main.java** w edytorze
-2. Znajdź **zielony trójkąt** ▶️ obok `public static void main`
+2. Znajdź **zielony trójkąt** obok `public static void main`
 3. Kliknij **Run 'Main.main()'**
+
 4. Okno GUI powinno się otworzyć automatycznie
